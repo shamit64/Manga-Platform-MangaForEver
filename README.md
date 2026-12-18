@@ -2,6 +2,8 @@
 
 **Discover. Track. Review. Explore.**
 
+**[Live demo →](https://manga-platform-manga-for-ever-u3cr.vercel.app)**
+
 MangaForEver is a full-stack discovery, tracking and review platform for Japanese manga, Korean manhwa and Chinese manhua. Browse and search a real PostgreSQL-backed catalog of popular series imported from [AniList](https://anilist.co) (with their real cover art), keep a reading library with chapter progress, favorite and rate series, write reviews, and get recommendations that explain why each pick is there.
 
 The catalog keeps itself current: scheduled jobs (free, on GitHub Actions) pick up new chapters every 15 minutes, refresh metadata daily and re-curate the home page, and followers get a live in-app update, a push notification or an opt-in email digest.
@@ -26,6 +28,7 @@ The catalog keeps itself current: scheduled jobs (free, on GitHub Actions) pick 
 - [Data honesty rules](#data-honesty-rules)
 - [Screenshots](#screenshots)
 - [Known limitations and future work](#known-limitations-and-future-work)
+- [License](#license)
 
 ---
 
@@ -362,3 +365,7 @@ Captured from a local run with the sample catalog (generated covers; imported An
 
 
 MangaForEver hosts only chapters it has the right to show. Support creators by reading through official, licensed publishers.
+
+## License
+
+The code is released under the MIT license, see [LICENSE](LICENSE). Catalog data and cover art come from AniList and belong to their respective owners; see the note on AniList's terms above.
